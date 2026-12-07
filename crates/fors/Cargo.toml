@@ -1,0 +1,25 @@
+[package]
+name = "resign-fors"
+description = "FORS few-time signatures from FIPS 205 (SLH-DSA), with the SLH-DSA-SHA2-128s parameters."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+# The on-chain build uses platform-tools v1.53, which ships rustc 1.89.
+rust-version = "1.89"
+
+[features]
+default = ["signing"]
+# Key generation and signing. Off-chain only: needs a heap and HMAC.
+signing = ["dep:hmac", "dep:sha2"]
+
+[dependencies]
+# The "sha2" feature is only used off-chain. On Solana the crate calls the sol_sha256 syscall instead.
+solana-sha256-hasher = { version = "3.1", features = ["sha2"] }
+thiserror = { version = "2", default-features = false }
+hmac = { version = "0.13", optional = true }
+sha2 = { version = "0.11", default-features = false, optional = true }
+
+[dev-dependencies]
+proptest = "1"
+sha2 = { version = "0.11", default-features = false }
+slh-dsa = "0.2"
