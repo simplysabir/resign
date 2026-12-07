@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<style>
+.title{font:600 28px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.kicker{font:500 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8;letter-spacing:1.5px}
+.sub{font:16px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8B95A7}
+.h{font:600 18px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.t{font:16px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.m{font:14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8B95A7}
+.code{font:500 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#E6EAF2}
+.codem{font:13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#8B95A7}
+.codec{font:13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8}
+.ok{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#4ADE80}
+.no{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#F87171}
+.num{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A4558"/></marker>
+<marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38BDF8"/></marker>
+<marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4ADE80"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F87171"/></marker><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#232B3A"/></pattern></defs>
+<rect width="1200" height="440" rx="14" fill="#0B0E14"/>
+<rect width="1200" height="440" rx="14" fill="url(#grid)" opacity="0.55"/>
+<rect x="0.5" y="0.5" width="1199" height="439" rx="14" fill="none" stroke="#232B3A"/>
+<text x="48" y="52" class="kicker" text-anchor="start">01 · WHY</text>
+<text x="48" y="88" class="title" text-anchor="start">Two ways to guard a wallet</text>
+<text x="48" y="116" class="sub" text-anchor="start">What changes is the kind of key that is allowed to move the money.</text>
+<rect x="48" y="150" width="532" height="250" rx="10" fill="#121722" stroke="#232B3A" stroke-width="1.5"/>
+<text x="76" y="190" class="codem" text-anchor="start">normal wallet</text>
+<text x="76" y="220" class="h" text-anchor="start">One Ed25519 key, forever</text>
+<text x="76" y="262" class="t" text-anchor="start">Its public half is visible on-chain.</text>
+<text x="76" y="287" class="t" text-anchor="start">A large enough quantum computer could work</text>
+<text x="76" y="312" class="t" text-anchor="start">backwards from it to the secret key.</text>
+<text x="76" y="372" class="m" text-anchor="start">No such computer exists today.</text>
+<rect x="620" y="150" width="532" height="250" rx="10" fill="#121722" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="648" y="190" class="codec" text-anchor="start">resign wallet</text>
+<text x="648" y="220" class="h" text-anchor="start">A fresh hash-based key, every time</text>
+<text x="648" y="262" class="t" text-anchor="start">Keys are built only from hash functions.</text>
+<text x="648" y="287" class="t" text-anchor="start">Quantum computers only speed up attacks on</text>
+<text x="648" y="312" class="t" text-anchor="start">hashes a little, so the keys stay strong.</text>
+<text x="648" y="372" class="m" text-anchor="start">Same family as NIST's post-quantum standard SLH-DSA.</text>
+</svg>

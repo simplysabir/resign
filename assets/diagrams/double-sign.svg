@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540">
+<style>
+.title{font:600 28px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.kicker{font:500 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8;letter-spacing:1.5px}
+.sub{font:16px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8B95A7}
+.h{font:600 18px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.t{font:16px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.m{font:14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8B95A7}
+.code{font:500 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#E6EAF2}
+.codem{font:13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#8B95A7}
+.codec{font:13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8}
+.ok{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#4ADE80}
+.no{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#F87171}
+.num{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A4558"/></marker>
+<marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38BDF8"/></marker>
+<marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4ADE80"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F87171"/></marker><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#232B3A"/></pattern></defs>
+<rect width="1200" height="540" rx="14" fill="#0B0E14"/>
+<rect width="1200" height="540" rx="14" fill="url(#grid)" opacity="0.55"/>
+<rect x="0.5" y="0.5" width="1199" height="539" rx="14" fill="none" stroke="#232B3A"/>
+<text x="48" y="52" class="kicker" text-anchor="start">03 · SAFETY</text>
+<text x="48" y="88" class="title" text-anchor="start">What if you sign twice by accident?</text>
+<text x="48" y="116" class="sub" text-anchor="start">A double click, a retry, a second device. For hash-based keys this is the dangerous case.</text>
+<rect x="48" y="252" width="200" height="96" rx="10" fill="#121722" stroke="#232B3A" stroke-width="1.5"/>
+<text x="72" y="286" class="num" text-anchor="start">key 1</text>
+<text x="72" y="314" class="m" text-anchor="start">signs 3 different</text>
+<text x="72" y="334" class="m" text-anchor="start">transfers</text>
+<line x1="250" y1="300" x2="366" y2="190" stroke="#3A4558" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="370" y="150" width="352" height="80" rx="10" fill="#121722" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="394" y="184" class="code" text-anchor="start">send 1 SOL → alice</text>
+<text x="394" y="210" class="codem" text-anchor="start">next key:</text><text x="482" y="210" class="num" text-anchor="start">key 2</text>
+<line x1="726" y1="190" x2="796" y2="190" stroke="#4ADE80" stroke-width="2" marker-end="url(#arrow-green)"/>
+<text x="812" y="186" class="ok" text-anchor="start">LANDED</text>
+<text x="812" y="210" class="m" text-anchor="start">wallet moves to key 2</text>
+<line x1="250" y1="300" x2="366" y2="294" stroke="#3A4558" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="370" y="254" width="352" height="80" rx="10" fill="#121722" stroke="#232B3A" stroke-width="1.5"/>
+<text x="394" y="288" class="code" text-anchor="start">send 1 SOL → alice (retry)</text>
+<text x="394" y="314" class="codem" text-anchor="start">next key:</text><text x="482" y="314" class="num" text-anchor="start">key 2</text>
+<line x1="726" y1="294" x2="796" y2="294" stroke="#F87171" stroke-width="2" marker-end="url(#arrow-red)"/>
+<text x="812" y="290" class="no" text-anchor="start">REJECTED</text>
+<text x="812" y="314" class="m" text-anchor="start">wallet now wants key 2</text>
+<line x1="250" y1="300" x2="366" y2="398" stroke="#3A4558" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="370" y="358" width="352" height="80" rx="10" fill="#121722" stroke="#232B3A" stroke-width="1.5"/>
+<text x="394" y="392" class="code" text-anchor="start">send 3 SOL → dave (phone)</text>
+<text x="394" y="418" class="codem" text-anchor="start">next key:</text><text x="482" y="418" class="num" text-anchor="start">key 2</text>
+<line x1="726" y1="398" x2="796" y2="398" stroke="#F87171" stroke-width="2" marker-end="url(#arrow-red)"/>
+<text x="812" y="394" class="no" text-anchor="start">REJECTED</text>
+<text x="812" y="418" class="m" text-anchor="start">wallet now wants key 2</text>
+<rect x="48" y="466" width="1104" height="52" rx="10" fill="#0E1520" stroke="#232B3A" stroke-width="1.5"/>
+<text x="600" y="498" class="t" text-anchor="middle">Only one can land. Key 1 is retired at once, so what the extra signatures leaked about it is useless.</text>
+</svg>

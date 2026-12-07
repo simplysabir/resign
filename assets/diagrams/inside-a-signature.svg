@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<style>
+.title{font:600 28px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.kicker{font:500 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8;letter-spacing:1.5px}
+.sub{font:16px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8B95A7}
+.h{font:600 18px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.t{font:16px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EAF2}
+.m{font:14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8B95A7}
+.code{font:500 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#E6EAF2}
+.codem{font:13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#8B95A7}
+.codec{font:13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8}
+.ok{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#4ADE80}
+.no{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#F87171}
+.num{font:600 15px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#38BDF8}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A4558"/></marker>
+<marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38BDF8"/></marker>
+<marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4ADE80"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F87171"/></marker><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#232B3A"/></pattern></defs>
+<rect width="1200" height="720" rx="14" fill="#0B0E14"/>
+<rect width="1200" height="720" rx="14" fill="url(#grid)" opacity="0.55"/>
+<rect x="0.5" y="0.5" width="1199" height="719" rx="14" fill="none" stroke="#232B3A"/>
+<text x="48" y="52" class="kicker" text-anchor="start">04 · INSIDE</text>
+<text x="48" y="88" class="title" text-anchor="start">Inside one signature</text>
+<text x="48" y="116" class="sub" text-anchor="start">The math is FORS, one piece of NIST's hash-based standard. Only hashing, nothing else.</text>
+<text x="48" y="172" class="num" text-anchor="start">01</text><text x="88" y="172" class="t" text-anchor="start">Hash the transaction into 14 numbers, each between 0 and 4,095.</text>
+<text x="48" y="212" class="num" text-anchor="start">02</text><text x="88" y="212" class="t" text-anchor="start">Each number picks one secret leaf in its own tree. The wallet has 14 trees of 4,096 leaves.</text>
+<line x1="110.0" y1="390.0" x2="120.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="130.0" y1="390.0" x2="120.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="150.0" y1="390.0" x2="160.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="170.0" y1="390.0" x2="160.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="190.0" y1="390.0" x2="200.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="210.0" y1="390.0" x2="200.0" y2="344.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="230.0" y1="390.0" x2="240.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="250.0" y1="390.0" x2="240.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="120.0" y1="344.0" x2="140.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="160.0" y1="344.0" x2="140.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="200.0" y1="344.0" x2="220.0" y2="298.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="240.0" y1="344.0" x2="220.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="140.0" y1="298.0" x2="180.0" y2="252.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="220.0" y1="298.0" x2="180.0" y2="252.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="180.0" cy="252.0" r="5.8" fill="#38BDF8"/>
+<circle cx="140.0" cy="298.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="220.0" cy="298.0" r="5.8" fill="#38BDF8"/>
+<circle cx="120.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="160.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="200.0" cy="344.0" r="5.8" fill="#38BDF8"/>
+<circle cx="240.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="110.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="130.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="150.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="170.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="190.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="210.0" cy="390.0" r="8.0" fill="#F59E0B"/>
+<circle cx="230.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="250.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<text x="180" y="422" class="codem" text-anchor="middle">tree 1</text>
+<line x1="350.0" y1="390.0" x2="360.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="370.0" y1="390.0" x2="360.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="390.0" y1="390.0" x2="400.0" y2="344.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="410.0" y1="390.0" x2="400.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="430.0" y1="390.0" x2="440.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="450.0" y1="390.0" x2="440.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="470.0" y1="390.0" x2="480.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="490.0" y1="390.0" x2="480.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="360.0" y1="344.0" x2="380.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400.0" y1="344.0" x2="380.0" y2="298.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="440.0" y1="344.0" x2="460.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="480.0" y1="344.0" x2="460.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="380.0" y1="298.0" x2="420.0" y2="252.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="460.0" y1="298.0" x2="420.0" y2="252.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="420.0" cy="252.0" r="5.8" fill="#38BDF8"/>
+<circle cx="380.0" cy="298.0" r="5.8" fill="#38BDF8"/>
+<circle cx="460.0" cy="298.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="360.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="400.0" cy="344.0" r="5.8" fill="#38BDF8"/>
+<circle cx="440.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="480.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="350.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="370.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="390.0" cy="390.0" r="8.0" fill="#F59E0B"/>
+<circle cx="410.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="430.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="450.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="470.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="490.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<text x="420" y="422" class="codem" text-anchor="middle">tree 2</text>
+<line x1="590.0" y1="390.0" x2="600.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="610.0" y1="390.0" x2="600.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="630.0" y1="390.0" x2="640.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="650.0" y1="390.0" x2="640.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="670.0" y1="390.0" x2="680.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="690.0" y1="390.0" x2="680.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="710.0" y1="390.0" x2="720.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="730.0" y1="390.0" x2="720.0" y2="344.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="600.0" y1="344.0" x2="620.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="640.0" y1="344.0" x2="620.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="680.0" y1="344.0" x2="700.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="720.0" y1="344.0" x2="700.0" y2="298.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="620.0" y1="298.0" x2="660.0" y2="252.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="700.0" y1="298.0" x2="660.0" y2="252.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="660.0" cy="252.0" r="5.8" fill="#38BDF8"/>
+<circle cx="620.0" cy="298.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="700.0" cy="298.0" r="5.8" fill="#38BDF8"/>
+<circle cx="600.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="640.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="680.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="720.0" cy="344.0" r="5.8" fill="#38BDF8"/>
+<circle cx="590.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="610.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="630.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="650.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="670.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="690.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="710.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="730.0" cy="390.0" r="8.0" fill="#F59E0B"/>
+<text x="660" y="422" class="codem" text-anchor="middle">tree 3</text>
+<text x="860" y="336" class="h" text-anchor="middle">…</text>
+<line x1="950.0" y1="390.0" x2="960.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="970.0" y1="390.0" x2="960.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="990.0" y1="390.0" x2="1000.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1010.0" y1="390.0" x2="1000.0" y2="344.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1030.0" y1="390.0" x2="1040.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1050.0" y1="390.0" x2="1040.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1070.0" y1="390.0" x2="1080.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1090.0" y1="390.0" x2="1080.0" y2="344.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="960.0" y1="344.0" x2="980.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1000.0" y1="344.0" x2="980.0" y2="298.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1040.0" y1="344.0" x2="1060.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1080.0" y1="344.0" x2="1060.0" y2="298.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="980.0" y1="298.0" x2="1020.0" y2="252.0" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1060.0" y1="298.0" x2="1020.0" y2="252.0" stroke="#3A4558" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="1020.0" cy="252.0" r="5.8" fill="#38BDF8"/>
+<circle cx="980.0" cy="298.0" r="5.8" fill="#38BDF8"/>
+<circle cx="1060.0" cy="298.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="960.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="1000.0" cy="344.0" r="5.8" fill="#38BDF8"/>
+<circle cx="1040.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="1080.0" cy="344.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="950.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="970.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="990.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="1010.0" cy="390.0" r="8.0" fill="#F59E0B"/>
+<circle cx="1030.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="1050.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="1070.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<circle cx="1090.0" cy="390.0" r="5.0" fill="#0B0E14" stroke="#3A4558" stroke-width="1.6"/>
+<text x="1020" y="422" class="codem" text-anchor="middle">tree 14</text>
+<circle cx="104" cy="466" r="7" fill="#F59E0B"/>
+<text x="120" y="471" class="m" text-anchor="start">revealed leaf</text>
+<line x1="248" y1="466" x2="276" y2="466" stroke="#38BDF8" stroke-width="2.6"/>
+<text x="288" y="471" class="m" text-anchor="start">path the program climbs to rebuild the root</text>
+<text x="1152" y="471" class="codem" text-anchor="end">drawn with 8 leaves · real trees have 4,096</text>
+<text x="48" y="540" class="num" text-anchor="start">03</text><text x="88" y="540" class="t" text-anchor="start">The signature is those 14 leaves, plus the neighbouring hashes needed to climb to each root.</text>
+<text x="88" y="566" class="m" text-anchor="start">2,928 bytes in total.</text>
+<text x="48" y="620" class="num" text-anchor="start">04</text><text x="88" y="620" class="t" text-anchor="start">The program rebuilds the 14 roots, hashes them into one 16-byte public key, and compares it</text>
+<text x="88" y="646" class="t" text-anchor="start">with the key stored in the wallet. 185 hashes in all.</text>
+<text x="88" y="690" class="m" text-anchor="start">Why a key weakens: every different message reveals 14 more leaves for a forger to reuse.</text>
+</svg>
