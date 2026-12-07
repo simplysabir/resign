@@ -44,3 +44,44 @@ impl From<ResignError> for ProgramError {
         ProgramError::Custom(error as u32)
     }
 }
+
+impl ResignError {
+    /// The error for a `ProgramError::Custom` code, if the code is one of ours.
+    #[must_use]
+    pub fn from_code(code: u32) -> Option<Self> {
+        let error = match code {
+            0 => Self::InvalidInstructionData,
+            1 => Self::InvalidIntent,
+            2 => Self::WrongProgram,
+            3 => Self::WrongWallet,
+            4 => Self::WrongKeyIndex,
+            5 => Self::IntentExpired,
+            6 => Self::InvalidSignature,
+            7 => Self::WrongRecipient,
+            8 => Self::RecipientIsWallet,
+            9 => Self::InsufficientFunds,
+            10 => Self::WrongWalletAddress,
+            11 => Self::WalletAlreadyInitialized,
+            12 => Self::WalletNotInitialized,
+            13 => Self::AccountNotWritable,
+            14 => Self::KeyIndexExhausted,
+            15 => Self::LamportOverflow,
+            _not_ours => return None,
+        };
+        Some(error)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::ResignError;
+
+    #[test]
+    fn every_code_maps_back_to_its_error() {
+        for code in 0..=15 {
+            let error = ResignError::from_code(code);
+            assert_eq!(error.map(|error| error as u32), Some(code));
+        }
+        assert_eq!(ResignError::from_code(16), None);
+    }
+}

@@ -3,8 +3,10 @@
 //! Build the program before running these tests:
 //!
 //! ```text
-//! cargo build-sbf --tools-version v1.53 --manifest-path crates/program/Cargo.toml
+//! cargo build-sbf --tools-version v1.53 --arch v3 --manifest-path crates/program/Cargo.toml
 //! ```
+//!
+//! `--arch v3` matters: Solana no longer accepts new deployments of older sBPF versions.
 
 use std::collections::HashMap;
 use std::sync::{Mutex, OnceLock};
@@ -89,7 +91,7 @@ struct TestEnvironment {
 impl TestEnvironment {
     fn new() -> Self {
         let program_bytes = std::fs::read(PROGRAM_PATH).unwrap_or_else(|_| {
-            panic!("{PROGRAM_PATH} not found. Build it first: cargo build-sbf --tools-version v1.53 --manifest-path crates/program/Cargo.toml")
+            panic!("{PROGRAM_PATH} not found. Build it first: cargo build-sbf --tools-version v1.53 --arch v3 --manifest-path crates/program/Cargo.toml")
         });
         let mut svm = LiteSVM::new();
         svm.warp_to_slot(START_SLOT);
