@@ -1,0 +1,44 @@
+[package]
+name = "resign-program"
+description = "Solana program for Resign wallets, whose spending key is a FORS hash-based signature."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+# The on-chain build uses platform-tools v1.53, which ships rustc 1.89.
+rust-version = "1.89"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[features]
+default = []
+# Leave out the program entrypoint so other crates can use this one as a library.
+no-entrypoint = []
+# Off-chain helpers for building instructions.
+client = ["no-entrypoint"]
+
+[dependencies]
+pinocchio = "0.12"
+pinocchio-system = "0.7"
+resign-fors = { path = "../fors", default-features = false }
+solana-address = "2.8"
+thiserror = { version = "2", default-features = false }
+
+# Finding a PDA off-chain needs curve math. On Solana it is a syscall instead.
+[target.'cfg(not(target_os = "solana"))'.dependencies]
+solana-address = { version = "2.8", features = ["curve25519"] }
+
+[dev-dependencies]
+litesvm = "0.18.3"
+resign-fors = { path = "../fors" }
+resign-program = { path = ".", features = ["client"] }
+solana-instruction = "~3.5"
+solana-keypair = "3.1.2"
+solana-message = "4.6"
+solana-signer = "3.0.1"
+solana-instruction-error = "2.5"
+solana-transaction = "4.3"
+solana-transaction-error = "3.4"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

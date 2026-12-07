@@ -1,8 +1,13 @@
 [workspace]
 resolver = "3"
-members = ["crates/fors"]
+members = ["crates/fors", "crates/program"]
 
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
+
+# Signing a message hashes about 344,000 times (this key plus the next one).
+# Optimizing the SHA-256 crates keeps debug test runs fast.
+[profile.dev.package.sha2]
+opt-level = 3
