@@ -36,7 +36,8 @@ const PROGRAM_PATH: &str = concat!(
 /// test transaction is checked against it here.
 const MAX_TRANSACTION_SIZE: usize = 4096;
 
-/// The compute budget the spec sets for `Execute` with a SOL transfer.
+/// Compute budget for `Execute` with a SOL transfer. Verification alone costs
+/// about 37,500 compute units, so this leaves room for the rest of the work.
 const EXECUTE_COMPUTE_UNIT_TARGET: u64 = 60_000;
 
 /// Tests set the clock themselves, because LiteSVM does not start at slot 0.

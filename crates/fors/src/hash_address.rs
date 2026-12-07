@@ -1,5 +1,5 @@
 //! Hash addresses (FIPS 205: ADRS), in the 22-byte compressed form that the
-//! SHA2 hash functions use (FIPS 205, section 11.2).
+//! SHA2 hash functions use (NIST FIPS 205, section 11.2).
 //!
 //! Every hash call in FORS includes an address that says exactly which node
 //! it computes. No two hash calls in the scheme ever hash the same input,
@@ -22,7 +22,7 @@ pub(crate) const COMPRESSED_ADDRESS_LEN: usize = 22;
 
 pub(crate) type CompressedAddress = [u8; COMPRESSED_ADDRESS_LEN];
 
-/// Address types used by FORS (FIPS 205, section 4.2).
+/// Address types used by FORS (NIST FIPS 205, section 4.2).
 #[derive(Clone, Copy)]
 #[repr(u8)]
 enum AddressType {

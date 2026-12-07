@@ -1,4 +1,4 @@
-//! The hash functions FORS uses, from FIPS 205 section 11.2.1 (SHA2 version,
+//! The hash functions FORS uses, from NIST FIPS 205 section 11.2.1 (SHA2 version,
 //! security category 1).
 //!
 //! Each function is SHA-256 over a fixed layout of inputs, cut to 16 bytes.
