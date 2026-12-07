@@ -2974,7 +2974,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "resign-cli"
+name = "resign"
 version = "0.1.0"
 dependencies = [
  "anyhow",

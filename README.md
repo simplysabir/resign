@@ -58,11 +58,10 @@ The quantum column assumes Grover's algorithm halves the exponent, which is the 
 
 ## Try it on devnet
 
-You need Rust and a devnet keypair with some SOL at `~/.config/solana/id.json`. It only pays transaction fees.
+You need Rust 1.97.1 or newer and a devnet keypair with some SOL at `~/.config/solana/id.json`. It only pays transaction fees.
 
 ```sh
-cargo build --release -p resign-cli
-alias resign=./target/release/resign
+cargo install resign --locked
 
 resign new --program-id bjjhDrTXPK8GMCRRRk4opE2xsUusYufZFFq2DZXEaMc
 resign init                                    # create the wallet account

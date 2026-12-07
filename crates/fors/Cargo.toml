@@ -4,8 +4,12 @@ description = "FORS few-time signatures from FIPS 205 (SLH-DSA), with the SLH-DS
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
+readme.workspace = true
 # The on-chain build uses platform-tools v1.53, which ships rustc 1.89.
 rust-version = "1.89"
+keywords = ["fors", "slh-dsa", "fips205", "post-quantum", "signature"]
+categories = ["cryptography", "no-std"]
 
 [features]
 default = ["signing"]

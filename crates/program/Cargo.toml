@@ -4,8 +4,12 @@ description = "Solana program for Resign wallets, whose spending key is a FORS h
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
+readme.workspace = true
 # The on-chain build uses platform-tools v1.53, which ships rustc 1.89.
 rust-version = "1.89"
+keywords = ["solana", "post-quantum", "fors", "wallet", "pinocchio"]
+categories = ["cryptography::cryptocurrencies"]
 
 [lib]
 crate-type = ["cdylib", "lib"]
@@ -20,7 +24,7 @@ client = ["no-entrypoint"]
 [dependencies]
 pinocchio = "0.12"
 pinocchio-system = "0.7"
-resign-fors = { path = "../fors", default-features = false }
+resign-fors = { version = "0.1.0", path = "../fors", default-features = false }
 solana-address = "2.8"
 thiserror = { version = "2", default-features = false }
 

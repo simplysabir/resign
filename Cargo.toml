@@ -6,6 +6,8 @@ members = ["crates/cli", "crates/fors", "crates/program"]
 version = "0.1.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/simplysabir/resign"
+readme = "README.md"
 
 # Signing a message hashes about 344,000 times (this key plus the next one).
 # Optimizing the SHA-256 crates keeps debug test runs fast.
